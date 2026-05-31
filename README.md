@@ -15,114 +15,80 @@
 
 > Build a modern furniture e-commerce store with an AI shopping assistant, real-time inventory updates, and a powerful admin dashboard — all powered by cutting-edge technologies.
 
-<div align="center">
+## Project Description
 
-| 👥 **Who It's For** | ⚡ **Key Differentiators** | 🔧 **Technical Highlights** |
-|:---:|:---:|:---:|
-| Developers learning modern full-stack patterns with AI integration | **Sanity App SDK** for real-time data & **Clerk AgentKit** for authenticated AI tools | Claude AI shopping assistant, live inventory updates, Stripe checkout |
+AI-powered e-commerce platform built with Next.js 16, Sanity, Clerk + AgentKit, Stripe checkout, and Vercel AI. The app includes real-time inventory updates, authenticated AI shopping, order tracking, and an admin dashboard backed by Sanity CMS.
 
-</div>
+## Setup Instructions
 
----
+1. Clone the repository.
+2. Install dependencies: `pnpm install` (or `npm install`).
+3. Create a `.env` file with your Sanity, Clerk, Stripe, and Vercel API keys.
+4. Run the development server: `pnpm dev`.
+5. Open `http://localhost:3000` in your browser.
 
-## 👇🏼 DO THIS Before You Get Started
+## Technologies Used
 
-Use THESE links to set up your accounts (It's a special affiliate link which lets us continue to do builds like this FREE for you!):
+- Next.js 16
+- React 19
+- TypeScript
+- Sanity CMS + App SDK
+- Clerk authentication + AgentKit
+- Stripe
+- Vercel AI Gateway
+- Tailwind CSS / shadcn/ui
+- Zustand
+- Claude AI
 
-- [**Get Started with Sanity →**](https://www.sanity.io/sonny?utm_source=youtube&utm_medium=video&utm_content=ai-ecommerce-platform)
-- [**Get Started with Clerk →**](https://go.clerk.com/uc48FAP)
+## How to Run Locally
 
-| Service | Description | ‼️ LINK TO USE ‼️ |
-|---------|-------------|------|
-| 🧡 **Sanity** | Headless CMS with real-time capabilities & App SDK | [**Get Started with Sanity →**](https://www.sanity.io/sonny?utm_source=youtube&utm_medium=video&utm_content=ai-ecommerce-platform) |
-| 💜 **Clerk** | Authentication with AgentKit for AI context | [**Get Started with Clerk →**](https://go.clerk.com/uc48FAP) |
+- Install dependencies: `pnpm install`
+- Create and configure `.env` with required API keys
+- Start the app: `pnpm dev`
+- Visit `http://localhost:3000`
+- Access Sanity Studio at `http://localhost:3000/studio` if configured
+
+## Deployment Link
+
+- TBD (will add after publishing on Vercel)
 
 ---
 
 ## 🤔 What Is This App?
 
-**Think of it as a furniture store with a brain.**
+**A custom AI-enabled e-commerce platform built from scratch.**
 
-This is a full-featured e-commerce platform where customers can:
+This app includes customer shopping, AI-powered product discovery, secure Stripe checkout, user order management, and an admin interface for inventory and order monitoring.
 
-- 🛒 **Browse & Buy** — Shop premium furniture with real-time stock updates
-- 🤖 **Chat with AI** — Ask the AI assistant to find products, check prices, or track orders
-- 📦 **Track Orders** — View order history and delivery status (when signed in)
+### What this project does:
 
-And store owners get:
+- 🛒 Browse products with stock-aware inventory
+- 🤖 Use an AI shopping assistant for product search and order lookup
+- 💳 Complete checkout using Stripe
+- 📦 Track orders and view order history when signed in
+- 🧑‍💼 Manage products and orders through the admin dashboard
 
-- 📊 **AI-Powered Insights** — Dashboard with sales trends, inventory alerts, and action items
-- ✏️ **Real-time Editing** — Manage products and orders with instant updates via Sanity App SDK
-- 🔔 **Smart Alerts** — Low stock warnings and unfulfilled order notifications
-
-### Key Concepts Explained
+### Key Concepts
 
 | Term | What It Means |
 |------|---------------|
-| **CMS (Content Management System)** | Where all your products, orders, and content live — in this case, Sanity |
-| **Real-time Content** | When you update a product in Sanity, it instantly appears on the website |
-| **AI Shopping Assistant** | A chatbot powered by Claude AI that can search products and check your orders |
-| **App SDK** | Sanity's toolkit for building custom applications with direct database access |
+| **CMS** | Sanity stores products, orders, and content for the storefront and admin dashboard |
+| **AI Assistant** | A chatbot that helps customers search products and review their orders |
+| **Authenticated experience** | Clerk protects user data and enables personalized order access |
+| **Real-time updates** | Sanity Live keeps product and inventory data current without manual refresh |
 
 ---
 
-## 🎯 What You'll Learn
+## 🎯 What This Project Includes
 
-✅ **Next.js 16** with App Router & Server/Client Components + Server Actions!
-
-✅ **Clerk authentication** with AgentKit for AI-aware user context!
-
-✅ **Sanity CMS** with App SDK for real-time data mutations & live content updates!
-
-✅ **Vercel AI SDK** with AI Gateway for multi-provider LLM support (Claude, GPT, Cohere)!
-
-✅ **Stripe payments** with webhooks for secure checkout & order processing!
-
-✅ **shadcn/ui + Tailwind CSS v4** for beautiful, accessible UI components!
-
-✅ **Zustand state management** with localStorage persistence for cart!
-
-✅ **Mobile-responsive design** with modern layouts & dark mode!
-
-✅ **AI Shopping Assistant** with custom tools for product search & order tracking!
-
-✅ **AI Admin Dashboard** with Claude-powered insights, sales trends & recommendations!
-
-✅ **GROQ queries** with TypeGen for type-safe Sanity data fetching!
-
-✅ **Real-time UI updates** via Sanity Live — no polling required!
-
-✅ **Custom AI tools** scoped to authenticated users (orders only visible when signed in)!
-
-✅ **Webhook-driven order creation** with automatic stock management!
-
-✅ **Embedded Sanity Studio** for content management at `/studio`! + SO MUCH MORE!
-
----
-
-## 🚀 Before We Dive In - Join the PAPAFAM!
-
-**Want to build apps like this from scratch?**
-
-Join thousands of developers learning to build production-ready applications with the latest technologies.
-
-### PAPAFAM Community Benefits
-
-- 🎓 Step-by-step video tutorials
-- 💬 Private Discord community
-- 🔥 Weekly coding challenges
-- 📁 Access to all project source code
-- 🏆 Certificate of completion
-
-### Real Results
-
-> "I landed my first developer job after completing the PAPAFAM course!" — Community Member
-
-<div align="center">
-
-### [🎯 Join the PAPAFAM Course →](https://www.papareact.com/course)
-
-</div>
+- Next.js 16 with App Router and server/client components
+- Clerk authentication with AgentKit integration
+- Sanity CMS with App SDK for real-time data operations
+- Stripe checkout with webhook-driven order processing
+- AI Shopping Assistant powered by Vercel AI and Claude
+- Tailwind CSS / shadcn/ui for responsive design
+- TypeScript, Zustand, and type-safe Sanity schemas
+- Embedded Sanity Studio for managing product and order content
 
 ---
 
@@ -234,18 +200,18 @@ Before you begin, ensure you have:
 
 - **Node.js 18+** — [Download here](https://nodejs.org/)
 - **pnpm** — Install with `npm install -g pnpm`
-- **Sanity Account** — [Create free account](https://www.sanity.io/sonny?utm_source=youtube&utm_medium=video&utm_content=ai-ecommerce-platform)
-- **Clerk Account** — [Create free account](https://go.clerk.com/uc48FAP)
-- **Stripe Account** — [Create account](https://stripe.com/)
-- **Vercel Account** — For AI Gateway access
+- **Sanity Account** — Create at https://www.sanity.io/
+- **Clerk Account** — Create at https://clerk.com/
+- **Stripe Account** — Create at https://stripe.com/
+- **Vercel Account** — Create at https://vercel.com/
 
 ### Step-by-Step Setup
 
 #### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sonnysangha/ai-ecommerce-sanity-clerk.git
-cd ai-ecommerce-sanity-clerk
+git clone https://github.com/<your-username>/<repo>.git
+cd <repo>
 ```
 
 #### 2. Install Dependencies
@@ -359,7 +325,7 @@ This app uses **Sanity** as its headless CMS with the following document types:
 | `name` | string | Product name |
 | `slug` | slug | URL-friendly identifier |
 | `description` | text | Product description |
-| `price` | number | Price in GBP |
+| `price` | number | Price in PKR |
 | `category` | reference | Link to category |
 | `material` | string | wood, metal, fabric, leather, glass |
 | `color` | string | black, white, oak, walnut, grey, natural |
@@ -383,7 +349,7 @@ This app uses **Sanity** as its headless CMS with the following document types:
 |-------|------|-------------|
 | `orderNumber` | string | Unique order ID (e.g., ORD-ABC123) |
 | `items` | array | Products with quantity and price at purchase |
-| `total` | number | Order total in GBP |
+| `total` | number | Order total in PKR |
 | `status` | string | pending, paid, shipped, delivered, cancelled |
 | `customer` | reference | Link to customer record |
 | `clerkUserId` | string | Clerk user identifier |
@@ -643,11 +609,7 @@ This project is licensed under the **Creative Commons Attribution-NonCommercial 
 
 ### 💼 Commercial Licensing
 
-Want to use this for a commercial project? Contact us:
-
-📧 **contact@papareact.com**
-
-See [LICENSE.md](./LICENSE.md) for full details.
+This project is licensed under the terms described in [LICENSE.md](./LICENSE.md).
 
 ---
 
@@ -704,8 +666,6 @@ See [LICENSE.md](./LICENSE.md) for full details.
 
 <div align="center">
 
-**Built with ❤️ by [Sonny Sangha](https://www.papareact.com/) & the PAPAFAM Community**
-
-[YouTube](https://www.youtube.com/@SonnySangha) · [Twitter](https://twitter.com/sonnysangha) · [Course](https://www.papareact.com/course)
+**Built with ❤️ by the project author**
 
 </div>
